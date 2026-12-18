@@ -19,7 +19,7 @@ public class Student {
     private final StudentFirstName firstName;
     private final StudentLastName lastName;
     private final StudentEmail email;
-    private final CompanyName company;                 
+    private final CompanyName company;
     private final StudentPhone phone;
     private final PostalAddress homeAddress;
     private final PostalAddress correspondenceAddress;
