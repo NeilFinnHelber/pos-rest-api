@@ -1,16 +1,15 @@
 package net.iqconsultancy.exercise.domain;
 
-import net.iqconsultancy.exercise.common.refs.StudentRef;
-import net.iqconsultancy.exercise.common.valueobjects.PostalAddress;
 import lombok.Builder;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
+import net.iqconsultancy.exercise.refs.StudentRef;
+import net.iqconsultancy.exercise.valueobjects.PostalAddress;
 
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Objects;
 
-/** Aggregate root. */
 @Getter
 @EqualsAndHashCode(of = "id")
 public class Student {
@@ -20,10 +19,10 @@ public class Student {
     private final StudentFirstName firstName;
     private final StudentLastName lastName;
     private final StudentEmail email;
-    private final CompanyName company;                 // optional
-    private final StudentPhone phone;                  // optional
+    private final CompanyName company;                 
+    private final StudentPhone phone;
     private final PostalAddress homeAddress;
-    private final PostalAddress correspondenceAddress; // optional
+    private final PostalAddress correspondenceAddress;
     private final LocalDate registeredOn;
     private final StudentStatusEnum status;
     private final boolean active;

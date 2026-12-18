@@ -1,6 +1,7 @@
 package net.iqconsultancy.exercise.domain;
 
-import net.iqconsultancy.exercise.common.SingleValue;
+
+import net.iqconsultancy.exercise.SingleValue;
 
 public record StudentFirstName(String value) implements SingleValue<String> {
     public StudentFirstName {

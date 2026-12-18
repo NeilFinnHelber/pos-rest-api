@@ -1,6 +1,7 @@
 package net.iqconsultancy.exercise.domain;
 
-import net.iqconsultancy.exercise.common.CodedEnum;
+
+import net.iqconsultancy.exercise.CodedEnum;
 
 public enum StudentNoteKindEnum implements CodedEnum {
     REMARK("RE"),

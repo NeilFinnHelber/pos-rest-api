@@ -1,6 +1,6 @@
 package net.iqconsultancy.exercise.domain;
 
-import net.iqconsultancy.exercise.common.CodedEnum;
+import net.iqconsultancy.exercise.CodedEnum;
 
 public enum StudentStatusEnum implements CodedEnum {
     ACTIVE("A"),
